@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SkillBridge – Verified Internships</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="page-internships">
+    <header class="sb-header">
+      <div class="sb-container sb-header-inner">
+        <a href="index.html" class="sb-logo">
+          <span class="sb-logo-mark">SB</span>
+          <span class="sb-logo-text">SkillBridge</span>
+        </a>
+        <nav class="sb-nav">
+          <a href="courses.html" class="sb-nav-link">Courses</a>
+          <a href="internships.html" class="sb-nav-link sb-nav-link-active">Internships</a>
+          <a href="dashboard.html" class="sb-nav-link">Student Dashboard</a>
+          <a href="profile.html" class="sb-nav-link">Profile</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="sb-main">
+      <section class="sb-section">
+        <div class="sb-container">
+          <div class="sb-page-header">
+            <div>
+              <h1 class="sb-page-title">Verified internships</h1>
+              <p class="sb-page-subtitle">
+                Apply to internships that recognize your verified learning and portfolio.
+              </p>
+            </div>
+            <div class="sb-page-header-meta">
+              <span class="sb-badge-verified-internship">
+                <span class="sb-icon-check"></span>
+                Verified Internship
+              </span>
+              <p class="sb-page-header-text">
+                Every internship is vetted for authenticity and fair, student‑friendly conditions.
+              </p>
+            </div>
+          </div>
+
+          <div id="internships-list" class="sb-grid sb-grid-2"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="sb-footer">
+      <div class="sb-container sb-footer-inner">
+        <p class="sb-footer-text">
+          All courses and internships on SkillBridge are manually verified for quality and
+          authenticity.
+        </p>
+        <p class="sb-footer-subtext">SkillBridge – Bridging Skills to Careers.</p>
+      </div>
+    </footer>
+
+    <!-- Application Modal -->
+    <div id="application-modal" class="sb-modal-overlay" style="display: none">
+      <div class="sb-modal-container">
+        <div class="sb-modal-header">
+          <h2 id="modal-title">Apply for Internship</h2>
+          <button type="button" class="sb-modal-close" id="modal-close-btn" aria-label="Close">×</button>
+        </div>
+        <div class="sb-modal-body">
+          <div id="modal-internship-info" class="sb-card sb-card-highlight" style="margin-bottom: 1.5rem"></div>
+          <form id="application-form">
+            <input type="hidden" id="application-internship-id" name="internshipId" />
+            <div style="display: flex; flex-direction: column; gap: 1.2rem">
+              <div>
+                <label for="app-name" style="display: block; margin-bottom: 0.4rem; font-size: 0.9rem; font-weight: 550"
+                  >Full Name <span style="color: #ef4444">*</span></label
+                >
+                <input
+                  type="text"
+                  id="app-name"
+                  name="name"
+                  required
+                  style="width: 100%; padding: 0.6rem; border-radius: 8px; border: 1px solid var(--sb-border-subtle); font-size: 0.95rem"
+                />
+                <span class="error-message" id="error-app-name" style="display: none; color: #ef4444; font-size: 0.85rem; margin-top: 0.3rem"></span>
+              </div>
+              <div>
+                <label for="app-email" style="display: block; margin-bottom: 0.4rem; font-size: 0.9rem; font-weight: 550"
+                  >Email Address <span style="color: #ef4444">*</span></label
+                >
+                <input
+                  type="email"
+                  id="app-email"
+                  name="email"
+                  required
+                  style="width: 100%; padding: 0.6rem; border-radius: 8px; border: 1px solid var(--sb-border-subtle); font-size: 0.95rem"
+                />
+                <span class="error-message" id="error-app-email" style="display: none; color: #ef4444; font-size: 0.85rem; margin-top: 0.3rem"></span>
+              </div>
+              <div>
+                <label for="app-college" style="display: block; margin-bottom: 0.4rem; font-size: 0.9rem; font-weight: 550"
+                  >College/University <span style="color: #ef4444">*</span></label
+                >
+                <input
+                  type="text"
+                  id="app-college"
+                  name="college"
+                  required
+                  style="width: 100%; padding: 0.6rem; border-radius: 8px; border: 1px solid var(--sb-border-subtle); font-size: 0.95rem"
+                />
+                <span class="error-message" id="error-app-college" style="display: none; color: #ef4444; font-size: 0.85rem; margin-top: 0.3rem"></span>
+              </div>
+              <div>
+                <label for="app-cover-letter" style="display: block; margin-bottom: 0.4rem; font-size: 0.9rem; font-weight: 550"
+                  >Cover Letter <span style="color: #ef4444">*</span>
+                  <span style="color: var(--sb-text-muted); font-weight: normal; font-size: 0.85rem"> (200-500 words recommended)</span></label
+                >
+                <textarea
+                  id="app-cover-letter"
+                  name="coverLetter"
+                  required
+                  rows="6"
+                  placeholder="Tell us why you're interested in this internship and how your skills align..."
+                  style="width: 100%; padding: 0.6rem; border-radius: 8px; border: 1px solid var(--sb-border-subtle); font-size: 0.95rem; font-family: inherit; resize: vertical"
+                ></textarea>
+                <span class="error-message" id="error-app-cover-letter" style="display: none; color: #ef4444; font-size: 0.85rem; margin-top: 0.3rem"></span>
+              </div>
+              <div>
+                <label for="app-resume" style="display: block; margin-bottom: 0.4rem; font-size: 0.9rem; font-weight: 550"
+                  >Resume/Portfolio Link</label
+                >
+                <input
+                  type="url"
+                  id="app-resume"
+                  name="resumeLink"
+                  placeholder="https://github.com/yourusername or https://yourportfolio.com"
+                  style="width: 100%; padding: 0.6rem; border-radius: 8px; border: 1px solid var(--sb-border-subtle); font-size: 0.95rem"
+                />
+                <span style="display: block; margin-top: 0.3rem; font-size: 0.85rem; color: var(--sb-text-muted)"
+                  >Link to your GitHub, portfolio, or resume (optional)</span
+                >
+              </div>
+            </div>
+            <div style="display: flex; gap: 0.75rem; margin-top: 1.5rem; flex-wrap: wrap">
+              <button type="submit" class="sb-btn sb-btn-primary">Submit Application</button>
+              <button type="button" class="sb-btn sb-btn-ghost" id="modal-cancel-btn">Cancel</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/navigation.js"></script>
+  </body>
+</html>
+

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SkillBridge – Verified Courses</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="page-courses">
+    <header class="sb-header">
+      <div class="sb-container sb-header-inner">
+        <a href="index.html" class="sb-logo">
+          <span class="sb-logo-mark">SB</span>
+          <span class="sb-logo-text">SkillBridge</span>
+        </a>
+        <nav class="sb-nav">
+          <a href="courses.html" class="sb-nav-link sb-nav-link-active">Courses</a>
+          <a href="internships.html" class="sb-nav-link">Internships</a>
+          <a href="dashboard.html" class="sb-nav-link">Student Dashboard</a>
+          <a href="profile.html" class="sb-nav-link">Profile</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="sb-main">
+      <section class="sb-section">
+        <div class="sb-container">
+          <div class="sb-page-header">
+            <div>
+              <h1 class="sb-page-title">Verified skill programs</h1>
+              <p class="sb-page-subtitle">
+                Learn from trusted training partners with hands‑on, portfolio‑ready projects.
+              </p>
+            </div>
+            <div class="sb-page-header-meta">
+              <span class="sb-badge-verified-partner">
+                <span class="sb-icon-check"></span>
+                Verified Partner
+              </span>
+              <p class="sb-page-header-text">
+                Every course on SkillBridge is manually reviewed for quality and relevance.
+              </p>
+            </div>
+          </div>
+
+          <div class="sb-filter-bar">
+            <div class="sb-filter-group">
+              <label for="course-mode-filter" class="sb-filter-label">Mode</label>
+              <select id="course-mode-filter" class="sb-select">
+                <option value="all">All</option>
+                <option value="Online">Online</option>
+                <option value="Offline">Offline</option>
+                <option value="Hybrid">Hybrid</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="courses-list" class="sb-grid sb-grid-3"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="sb-footer">
+      <div class="sb-container sb-footer-inner">
+        <p class="sb-footer-text">
+          All courses and internships on SkillBridge are manually verified for quality and
+          authenticity.
+        </p>
+        <p class="sb-footer-subtext">SkillBridge – Bridging Skills to Careers.</p>
+      </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/navigation.js"></script>
+  </body>
+</html>
+
